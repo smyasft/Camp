@@ -1,4 +1,3 @@
-
 <!-- Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:fad0c4,100:a18cd1&height=200&section=header&text=%F0%9F%90%BE%20smyasft%20%F0%9F%90%BE&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=meow%20world%20%E2%80%A2%20cat%20powered%20dev&descAlignY=60&descSize=18" />
 
@@ -16,9 +15,8 @@
       <img src="https://skillicons.dev/icons?i=python,html,css,cpp,js,php,docker,unity,idea,vscode&perline=5&theme=dark" alt="lenguajes" />
     </td>
     <td align="center" width="50%">
-      <img width="200" height="243" alt="7309b573-0955-41c5-aa2d-ea0ac5364f78" src="https://github.com/user-attachments/assets/51fca45c-72b4-476f-89b0-d4c8cbbe13d6" />
-<br/>
-      <b> 😹 </b><br/>
+      <img src="https://gh.ali360.cloudns.ch/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" height="260" alt="gato bailando" /><br/>
+      <b>🕺 gato bailando</b><br/>
       <sub>yo cuando mi código corre a la primera</sub>
     </td>
   </tr>
@@ -26,10 +24,15 @@
 
 <p align="center">🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾</p>
 
-<h2 align="center">🔥 Mi racha</h2>
+<h2 align="center">☕ Racha con cafecito</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=smyasft&locale=es&hide_border=true&background=0D1117&ring=FF8FAB&fire=FF8FAB&currStreakNum=FAD0C4&sideNums=A18CD1&currStreakLabel=FF8FAB&sideLabels=FAD0C4&dates=8B949E&stroke=30363D" alt="racha" />
+  <img src="https://streak-stats.demolab.com?user=smyasft&locale=es&hide_border=true&border_radius=16&background=2B1D14&ring=D4A373&fire=F4A261&currStreakNum=FFE8D6&sideNums=FFE8D6&currStreakLabel=F4A261&sideLabels=D4A373&dates=B08968&stroke=6F4E37" alt="racha" />
+</p>
+
+<p align="center">
+  <img src="https://gh.ali360.cloudns.ch/user-attachments/assets/3f3ce85f-451d-4667-b06a-94c8288b2e50" width="230" alt="gato con café" /><br/>
+  <sub><i>"un café más y lo termino" — el gato, 3:00 a.m.</i></sub>
 </p>
 
 <br/>
