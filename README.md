@@ -11,12 +11,13 @@
 <table align="center">
   <tr>
     <td align="center">
-      <img src="assets/gato-boxeador.gif" height="260" alt="gato boxeador" /><br/>
+     <img width="487" height="280" alt="image" src="https://github.com/user-attachments/assets/10f8ab3f-cc1a-4580-b5c8-b15001bb776f" />
+ <br/>
       <b>🥊 Gato boxeador</b><br/>
       <sub>yo peleando con un bug</sub>
     </td>
     <td align="center">
-<img width="420" height="480" alt="f871df8d97a5cb660c41bdba67cf414e" src="https://github.com/user-attachments/assets/02329775-2d97-40a4-8825-768e5fc2a35d" />
+<img width="420" height="480" alt="f871df8d97a5cb660c41bdba67cf414e" src="https://github.com/user-attachments/assets/02329775-2d97-40a4-8825-768e5fc2a35d"
  /><br/>
       <b>☕ Gato elegante</b><br/>
       <sub>yo cuando por fin compila</sub>
