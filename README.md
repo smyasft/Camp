@@ -7,44 +7,32 @@
 
 <p align="center">🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾</p>
 
-<!-- Los gatos -->
+<!-- Lenguajes + gato -->
 <table align="center">
   <tr>
-    <td align="center">
-    <img width="200" height="243" alt="a6385454-bbe2-41d9-8c3b-18e1e7d040ca" src="https://github.com/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" />
- <br/>
-      <b>😵‍💫</b><br/>
-      <sub>yo peleando con un bug</sub>
+    <td align="center" width="50%">
+      <h3>💻 Lo que sé usar</h3>
+      <img src="https://skillicons.dev/icons?i=python,html,css,cpp,js,php,docker,unity,idea,vscode&perline=5&theme=dark" alt="lenguajes" />
     </td>
-    <td align="center">
-<img width="420" height="480" alt="image" src="https://github.com/user-attachments/assets/3f3ce85f-451d-4667-b06a-94c8288b2e50"
- /><br/>
-      <b> 😽☕</b><br/>
-      <sub>yo cuando por fin compila</sub>
+    <td align="center" width="50%">
+      <img src="https://gh.ali360.cloudns.ch/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" height="260" alt="gato bailando" /><br/>
+      <b>🕺 gato bailando</b><br/>
+      <sub>yo cuando mi código corre a la primera</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾 &nbsp; 🐾</p>
 
-<h2 align="center">👻 Pac-Man se come mis contribuciones 🍒</h2>
+<h2 align="center">📈 Mi actividad</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw-githubusercontent-com.ali360.cloudns.ch/smyasft/smyasft/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw-githubusercontent-com.ali360.cloudns.ch/smyasft/smyasft/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw-githubusercontent-com.ali360.cloudns.ch/smyasft/smyasft/output/pacman-contribution-graph.svg">
-</picture>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=smyasft&bg_color=0d1117&color=ff8fab&line=a18cd1&point=fad0c4&area=true&area_color=ff8fab&hide_border=true&custom_title=Contribuciones%20de%20smyasft%20%F0%9F%90%BE" alt="actividad" />
 </p>
 
-<details align="center">
-<summary>🚀 <b>Nivel secreto: Galaga</b></summary>
-<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw-githubusercontent-com.ali360.cloudns.ch/smyasft/smyasft/output/galaga-contribution-graph-dark.svg">
-  <img alt="galaga contribution graph" src="https://raw-githubusercontent-com.ali360.cloudns.ch/smyasft/smyasft/output/galaga-contribution-graph.svg">
-</picture>
-</details>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=smyasft&theme=dracula&no-frame=true&no-bg=true&column=6&margin-w=10" alt="trofeos" />
+</p>
 
 <br/>
 
