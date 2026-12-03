@@ -1,3 +1,4 @@
+
 <!-- Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:fad0c4,100:a18cd1&height=200&section=header&text=%F0%9F%90%BE%20smyasft%20%F0%9F%90%BE&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=meow%20world%20%E2%80%A2%20cat%20powered%20dev&descAlignY=60&descSize=18" />
 
@@ -15,7 +16,7 @@
       <img src="https://skillicons.dev/icons?i=python,html,css,cpp,js,php,docker,unity,idea,vscode&perline=5&theme=dark" alt="lenguajes" />
     </td>
     <td align="center" width="50%">
-      <img src="https://gh.ali360.cloudns.ch/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" height="260" alt="gato bailando" /><br/>
+      <img width="200" height="243" alt="ba7d4d6b-b02e-410f-8869-83f8bd253073" src="https://github.com/user-attachments/assets/87de6b6c-5104-4b18-a817-f6ecdb0d492f" /><br/>
       <b>🕺 gato bailando</b><br/>
       <sub>yo cuando mi código corre a la primera</sub>
     </td>
