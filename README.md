@@ -16,7 +16,8 @@
       <sub>yo peleando con un bug</sub>
     </td>
     <td align="center">
-      <img src="assets/gato-cafe.jpg" height="260" alt="gato con café" /><br/>
+<img width="420" height="480" alt="f871df8d97a5cb660c41bdba67cf414e" src="https://github.com/user-attachments/assets/02329775-2d97-40a4-8825-768e5fc2a35d" />
+ /><br/>
       <b>☕ Gato elegante</b><br/>
       <sub>yo cuando por fin compila</sub>
     </td>
