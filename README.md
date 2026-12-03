@@ -15,8 +15,8 @@
       <img src="https://skillicons.dev/icons?i=python,html,css,cpp,js,php,docker,unity,idea,vscode&perline=5&theme=dark" alt="lenguajes" />
     </td>
     <td align="center" width="50%">
-      <img src="https://gh.ali360.cloudns.ch/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" height="260" alt="gato bailando" /><br/>
-      <b>🕺 gato bailando</b><br/>
+      <img width="200" height="243" alt="7309b573-0955-41c5-aa2d-ea0ac5364f78" src="https://github.com/user-attachments/assets/51fca45c-72b4-476f-89b0-d4c8cbbe13d6" /><br/>
+      <b> 😹 </b><br/>
       <sub>yo cuando mi código corre a la primera</sub>
     </td>
   </tr>
@@ -31,7 +31,8 @@
 </p>
 
 <p align="center">
-  <img src="https://gh.ali360.cloudns.ch/user-attachments/assets/3f3ce85f-451d-4667-b06a-94c8288b2e50" width="230" alt="gato con café" /><br/>
+  <img width="420" height="480" alt="image" src="https://github.com/user-attachments/assets/8c582d5b-a95d-4bb3-adde-01ff86195c6f" />
+<br/>
   <sub><i>"un café más y lo termino" — el gato, 3:00 a.m.</i></sub>
 </p>
 
