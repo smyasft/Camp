@@ -1,5 +1,3 @@
-<img width="200" height="243" alt="a6385454-bbe2-41d9-8c3b-18e1e7d040ca" src="https://github.com/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" />
-
 <!-- Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:fad0c4,100:a18cd1&height=200&section=header&text=%F0%9F%90%BE%20smyasft%20%F0%9F%90%BE&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=meow%20world%20%E2%80%A2%20cat%20powered%20dev&descAlignY=60&descSize=18" />
 
@@ -19,7 +17,7 @@
       <sub>yo peleando con un bug</sub>
     </td>
     <td align="center">
-<img width="200" height="243" alt="a6385454-bbe2-41d9-8c3b-18e1e7d040ca" src="https://github.com/user-attachments/assets/40ab18c3-57f2-4843-bf22-9f1ea4a79b42" />
+<img width="200" height="243" alt="a6385454-bbe2-41d9-8c3b-18e1e7d040ca" src="https://github.com/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" />
  /><br/>
       <b>☕ Gato elegante</b><br/>
       <sub>yo cuando por fin compila</sub>
