@@ -11,7 +11,7 @@
 <table align="center">
   <tr>
     <td align="center">
-     <img width="487" height="280" alt="image" src="https://github.com/user-attachments/assets/10f8ab3f-cc1a-4580-b5c8-b15001bb776f" />
+    
  <br/>
       <b>🥊 Gato boxeador</b><br/>
       <sub>yo peleando con un bug</sub>
