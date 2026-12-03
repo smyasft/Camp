@@ -1,3 +1,4 @@
+
 <!-- Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:fad0c4,100:a18cd1&height=200&section=header&text=%F0%9F%90%BE%20smyasft%20%F0%9F%90%BE&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=meow%20world%20%E2%80%A2%20cat%20powered%20dev&descAlignY=60&descSize=18" />
 
@@ -15,7 +16,7 @@
       <img src="https://skillicons.dev/icons?i=python,html,css,cpp,js,php,docker,unity,idea,vscode&perline=5&theme=dark" alt="lenguajes" />
     </td>
     <td align="center" width="50%">
-      <img width="200" height="243" alt="image" src="https://github.com/user-attachments/assets/b4156fa9-a873-4dc4-b6bc-f5db0ad94df8" />
+      <img width="200" height="243" alt="7309b573-0955-41c5-aa2d-ea0ac5364f78" src="https://github.com/user-attachments/assets/51fca45c-72b4-476f-89b0-d4c8cbbe13d6" />
 <br/>
       <b> 😹 </b><br/>
       <sub>yo cuando mi código corre a la primera</sub>
