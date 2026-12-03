@@ -1,9 +1,9 @@
 <!-- Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=William%20Rodr%C3%ADguez&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Automatizaci%C3%B3n&descAlignY=58&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=smyasft&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Colombia%20%E2%80%A2%20Java&descAlignY=58&descSize=16" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hola+%F0%9F%91%8B+soy+William;Backend+con+Java+%2B+Spring+Boot;Android+con+Kotlin+%F0%9F%93%B1;Founder+de+Perspective+AI+%F0%9F%A4%96;Todos+los+caminos+llevan+a+Java+%E2%98%95" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Hola+%F0%9F%91%8B+soy+smyasft;Full+stack+developer+de+Colombia;Aprendiendo+Java%2C+JavaScript+y+HTML;Todos+los+caminos+llevan+a+Java+%E2%98%95" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,18 +23,18 @@
 
 ### 🧑‍💻 Sobre mí
 
-- 🎓 Estudiante de **Ingeniería de Desarrollo de Software** (ITM) · Técnico en Análisis y Desarrollo de Software (SENA)
-- 💼 Experiencia como developer en **Tata Consultancy Services** (C#, Angular, SQL Server, Azure AI) y **Copatra**
-- 🚀 Fundador de **[Perspective AI](https://perspectiveia.com)** — automatización de datos para empresas en Latinoamérica
-- 🔭 Ahora mismo: **ServiTrack**, plataforma de tickets TI con agente de IA
+- 🇨🇴 Full stack developer de Colombia
+- 🔭 Ahora mismo trabajando con **Java**
+- 🌱 Aprendiendo **Java, JavaScript y HTML**
+- 💬 Pregúntame sobre **Java**
 - ⚡ Fun fact: todos los caminos llevan a Java ☕
 
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,androidstudio,cs,dotnet,angular,ts,js,html,css&perline=11" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,sass,tailwind,nodejs,php,python,c,cpp,rust&perline=13" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,docker,azure,git,github,postman,idea,vscode&perline=11" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,docker,linux,bash,git,github,unity&perline=10" />
 </p>
 
 ### 📊 Stats
@@ -69,8 +69,6 @@
 <p align="center">
   <a href="mailto:smyasft@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://perspectiveia.com"><img src="https://img.shields.io/badge/Perspective_AI-8957e5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://judas9016.vercel.app"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=110&section=footer" />
