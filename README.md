@@ -15,8 +15,9 @@
       <img src="https://skillicons.dev/icons?i=python,html,css,cpp,js,php,docker,unity,idea,vscode&perline=5&theme=dark" alt="lenguajes" />
     </td>
     <td align="center" width="50%">
-      <img src="https://gh.ali360.cloudns.ch/user-attachments/assets/0aa72bae-b18f-440c-89bf-01ef3c32cb81" height="260" alt="gato bailando" /><br/>
-      <b>🕺 gato bailando</b><br/>
+      <img width="200" height="243" alt="image" src="https://github.com/user-attachments/assets/b4156fa9-a873-4dc4-b6bc-f5db0ad94df8" />
+<br/>
+      <b> 😹 </b><br/>
       <sub>yo cuando mi código corre a la primera</sub>
     </td>
   </tr>
